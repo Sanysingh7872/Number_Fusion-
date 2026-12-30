@@ -1,0 +1,6 @@
+{
+  "name": "Number Fusion: Merge & Evolve",
+  "description": "A relaxing 5x5 number-merging puzzle game with 100 handcrafted levels, Endless, Daily Challenge, and Zen modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Number Fusion</string>
+    <string name="app_subtitle">Merge &amp; Evolve</string>
+    <string name="play_levels">Play Levels</string>
+    <string name="endless_mode">Endless Mode</string>
+    <string name="daily_challenge">Daily Challenge</string>
+    <string name="zen_mode">Zen Mode</string>
+    <string name="continue_game">Continue</string>
+</resources>
